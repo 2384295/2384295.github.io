@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e6f7a"/><stop offset="1" stop-color="#32a79f"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#g)"/><text x="32" y="40" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="white">23</text></svg>
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 | 2384295</title><link rel="stylesheet" href="styles.css"></head><body><main class="section"><div class="container" style="text-align:center"><h1>Page not found.</h1><a class="btn primary" href="./">Return Home</a></div></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="2384295 — trip planning, destination guidance and organized travel experiences.">
+<title>2384295 | Travel & Tourism</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><span class="mark">23</span><span>2384295</span></a>
+    <button id="menu">☰</button>
+    <nav id="nav">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container grid">
+    <div>
+      <span class="eyebrow">TRAVEL · EXPLORE · EXPERIENCE MORE</span>
+      <h1>Simple travel planning for future journeys.</h1>
+      <p>2384295 is a developing travel and tourism company focused on trip planning, destination guidance and organized travel experiences.</p>
+      <div class="actions">
+        <a class="btn primary" href="#services">Explore Services</a>
+        <a class="btn secondary" href="#about">About 2384295</a>
+      </div>
+    </div>
+    <div class="panel">
+      <small>2384295 TRAVEL</small>
+      <strong>Plan. Discover. Explore.</strong>
+      <p>Clear travel information designed around organization and destination discovery.</p>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="container four">
+    <div><b>Trip Planning</b><span>Organized guidance</span></div>
+    <div><b>Destination Guidance</b><span>Clear information</span></div>
+    <div><b>Tourism Experiences</b><span>Future categories</span></div>
+    <div><b>Group Travel</b><span>Shared journey planning</span></div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="heading">
+      <div><span class="eyebrow">SERVICES</span><h2>Travel support designed to stay clear and organized.</h2></div>
+      <p>Specific destinations, prices, packages and availability will be published only when officially confirmed.</p>
+    </div>
+    <div class="cards">
+      <article><span>01</span><h3>Trip Planning</h3><p>Future guidance designed around schedules, interests and travel preferences.</p></article>
+      <article><span>02</span><h3>Destination Guidance</h3><p>Organized information to help travelers better understand future destinations and options.</p></article>
+      <article><span>03</span><h3>Vacation Planning</h3><p>Planning support for future leisure travel and organized experiences.</p></article>
+      <article><span>04</span><h3>Group Travel</h3><p>Future planning for families, friends and organized groups.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="container two">
+    <div><span class="eyebrow">ABOUT 2384295</span><h2>Building a modern travel brand.</h2></div>
+    <div>
+      <p>2384295 is being developed as a travel company focused on clear information, destination discovery and organized travel planning.</p>
+      <p>As the company grows, official travel details will be added only after they are confirmed.</p>
+      <div class="values"><span>Exploration</span><span>Organization</span><span>Reliability</span><span>Clear Communication</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="heading compact"><div><span class="eyebrow">FAQ</span><h2>Frequently asked questions.</h2></div></div>
+    <details><summary>What services is 2384295 developing?</summary><p>The planned focus includes trip planning, destination guidance, tourism experiences, vacation planning and group travel.</p></details>
+    <details><summary>Are specific destinations available now?</summary><p>No specific destinations, packages or prices are currently published.</p></details>
+    <details><summary>Where can I find official contact details?</summary><p>Official 2384295 contact information will be published when available.</p></details>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container contact">
+    <div><span class="eyebrow">CONTACT</span><h2>Planning a future journey?</h2><p>Official contact information will be published when available.</p></div>
+    <a class="btn primary" href="https://2384295.github.io/">Official Website</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer">
+    <div><a class="brand" href="#home"><span class="mark">23</span><span>2384295</span></a><p>Travel. Explore. Experience more.</p></div>
+    <span>© 2026 2384295. All rights reserved.</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+User-agent: *
+Allow: /
+Sitemap: https://2384295.github.io/sitemap.xml
+
+const b=document.getElementById('menu');const n=document.getElementById('nav');if(b&&n){b.addEventListener('click',()=>n.classList.toggle('open'));n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));}
+<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://2384295.github.io/</loc></url></urlset>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f7faf9;color:#16313a;line-height:1.65}a{text-decoration:none;color:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}header{position:sticky;top:0;z-index:10;background:rgba(247,250,249,.95);backdrop-filter:blur(12px);border-bottom:1px solid #dfe9e8}.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:800}.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#0e6f7a,#32a79f);color:#fff}nav{display:flex;gap:24px;align-items:center;color:#4b666c}.cta{padding:9px 14px;background:#fff;border:1px solid #d8e5e3;border-radius:12px}#menu{display:none;border:0;background:none;font-size:1.5rem}.hero{padding:90px 0;background:linear-gradient(180deg,#f9fbfa,#eaf5f3)}.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.17em;color:#0d7f87}.hero h1,.heading h2,.about h2,.contact h2{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1.02;letter-spacing:-.045em;margin:15px 0 20px}.hero p{font-size:1.08rem;color:#61777b}.actions{display:flex;gap:14px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:14px;font-weight:700}.primary{background:linear-gradient(135deg,#0b717b,#1fa59f);color:#fff}.secondary{background:#fff;border:1px solid #d7e5e3}.panel{min-height:360px;border-radius:28px;padding:34px;color:#fff;background:radial-gradient(circle at 72% 20%,rgba(69,197,190,.34),transparent 27%),linear-gradient(145deg,#0a3340,#0a252d);display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 30px 70px rgba(15,69,75,.18)}.panel small{letter-spacing:.16em;color:#a6d0cc}.panel strong{font-size:2.5rem;line-height:1.05;margin:12px 0}.panel p{color:#afd0cd}.strip{background:#fff;border-block:1px solid #e1ebea}.four{display:grid;grid-template-columns:repeat(4,1fr)}.four>div{padding:24px 18px;border-right:1px solid #e5edec}.four b,.four span{display:block}.four span{font-size:.84rem;color:#748a8e}.section{padding:90px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:34px;margin-bottom:40px}.heading h2{font-size:clamp(2.2rem,4vw,3.7rem);max-width:680px}.heading>p{max-width:500px;color:#6b8185}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.cards article{background:#fff;border:1px solid #e0e9e8;border-radius:22px;padding:28px}.cards article>span{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#e5f4f1;color:#0c7c83;font-weight:800}.cards p{color:#6a8084}.about{background:#fff}.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}.two p{color:#61777b}.values{display:flex;flex-wrap:wrap;gap:9px}.values span{padding:8px 12px;border-radius:999px;background:#eef6f4;border:1px solid #dde9e6;color:#355b5e;font-size:.86rem}details{background:#fff;border:1px solid #dfe8e7;border-radius:16px;padding:0 20px;margin-bottom:12px}summary{cursor:pointer;padding:19px 0;font-weight:700}details p{margin:0 0 18px;color:#687e82}.contact{display:flex;justify-content:space-between;align-items:center;gap:26px;background:linear-gradient(135deg,#0a2e36,#10515b);color:#fff;border-radius:26px;padding:40px}.contact p{color:#a7c4c3}.footer{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:38px 0}.footer p,.footer>span{color:#70878b;font-size:.9rem}@media(max-width:900px){#menu{display:block}nav{position:absolute;top:82px;left:20px;right:20px;display:none;flex-direction:column;align-items:stretch;background:#fff;border:1px solid #dce7e5;padding:18px;border-radius:18px}nav.open{display:flex}.grid,.two{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}.heading,.contact{align-items:flex-start;flex-direction:column}.footer{align-items:flex-start;flex-direction:column}}@media(max-width:560px){.actions{flex-direction:column}.actions .btn{width:100%}.section{padding:72px 0}.hero{padding:64px 0}}
+Upload the CONTENTS of this ZIP directly to the root of 2384295.github.io.
+Required in root: index.html, styles.css, script.js, 404.html, sitemap.xml, robots.txt, .nojekyll, assets/
+GitHub Pages: Deploy from a branch → main → /(root).
